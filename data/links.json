@@ -17,7 +17,7 @@
     "link": "https://sznm.dev",
     "category": "personal",
     "imageURL": "https://og.sznm.dev/api/generate?template=plain&heading=Agustinus+Nathaniel&text=Product+Engineer+-+Building+scalable+web+and+mobile+products%2C+platform+tooling%2C+and+CI%2FCD+from+frontend+to+infrastructure.",
-    "backgroundColor": "rgb(18.02623294858342,18.028331584470095,18.034627492130117)",
+    "backgroundColor": "rgb(18.028391167192428,18.02944269190326,18.033648790746582)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -56,7 +56,7 @@
     "link": "https://beta.adxy.dev",
     "category": "personal",
     "imageURL": "https://beta.adxy.dev/images/og-banner.jpg",
-    "backgroundColor": "rgb(254.76526946107785,254.725748502994,254.70658682634732)",
+    "backgroundColor": "rgb(254.6181592039801,254.5771144278607,254.56716417910448)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -134,7 +134,7 @@
     "link": "https://mitul.ca",
     "category": "personal",
     "imageURL": "https://mitul.ca/og-2.png",
-    "backgroundColor": "rgb(12.367647058823529,74.5764705882353,50.98529411764706)",
+    "backgroundColor": "rgb(12.169390787518573,75.0297176820208,51.031203566121846)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -146,11 +146,11 @@
     "title": "Billy Sweeney",
     "link": "https://billysweeney.com",
     "category": "personal",
-    "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Billy Sweeney&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18,18,18)",
+    "imageURL": "https://billysweeney.com/assets/app/sharing-image-2400x2400.png",
+    "backgroundColor": "rgb(255,255,255)",
     "dimensions": {
-      "width": 1200,
-      "height": 630,
+      "height": 2400,
+      "width": 2400,
       "type": "png"
     },
     "addedOn": "2024-01-14T11:35:45.000Z"
@@ -173,7 +173,7 @@
     "link": "https://michaelandreuzza.com",
     "category": "personal",
     "imageURL": "https://michaelandreuzza.com/images/opengraph/facebook.jpg",
-    "backgroundColor": "rgb(43.958230958230956,43.92874692874693,43.95577395577396)",
+    "backgroundColor": "rgb(43.69282511210762,43.67040358744394,43.681614349775785)",
     "dimensions": {
       "height": 630,
       "width": 1600,
@@ -186,7 +186,7 @@
     "link": "https://studiovoila.com",
     "category": "company",
     "imageURL": "https://cdn.adminmypham.site/wp-content/uploads/2025/07/logo-squared.jpg",
-    "backgroundColor": "rgb(0.5403050108932462,0.2178649237472767,0.20043572984749455)",
+    "backgroundColor": "rgb(0.20995670995670995,0.05844155844155844,0.10064935064935066)",
     "dimensions": {
       "height": 1080,
       "orientation": 1,
@@ -239,7 +239,7 @@
     "link": "https://compoundplanning.com",
     "category": "company",
     "imageURL": "https://compoundplanning.com/images/og/new-home.jpg",
-    "backgroundColor": "rgb(254.97800776196635,254.97800776196635,254.97800776196635)",
+    "backgroundColor": "rgb(254.91160949868075,254.91160949868075,254.91160949868075)",
     "dimensions": {
       "height": 1260,
       "width": 2400,
@@ -252,7 +252,7 @@
     "link": "https://significa.co/projects",
     "category": "company",
     "imageURL": "https://a.storyblok.com/f/198185/2400x1260/6b78225295/projects.png/m/1200x630/",
-    "backgroundColor": "rgb(23.824817518248175,24.119221411192214,24.16058394160584)",
+    "backgroundColor": "rgb(23.978622327790973,24.175771971496438,23.89311163895487)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -265,7 +265,7 @@
     "link": "https://manuelmoreale.dev/",
     "category": "personal",
     "imageURL": "https://manuelmoreale.dev/assets/images/social.jpg",
-    "backgroundColor": "rgb(22.003027245206862,22.003027245206862,22.003027245206862)",
+    "backgroundColor": "rgb(22.04246713852376,22.04246713852376,22.04246713852376)",
     "dimensions": {
       "height": 675,
       "width": 1200,
@@ -278,7 +278,7 @@
     "link": "https://manuelmoreale.com/",
     "category": "blog",
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Manuel Moreale (Blog)&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18.00507614213198,18.00507614213198,18.00507614213198)",
+    "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
       "height": 627,
       "width": 1200,
@@ -304,7 +304,7 @@
     "link": "https://www.jointaste.de/",
     "category": "company",
     "imageURL": "https://jointaste.de/og-home.jpg",
-    "backgroundColor": "rgb(250.91463414634146,225.72648083623693,197.39198606271776)",
+    "backgroundColor": "rgb(250.51003344481606,226.04515050167225,198.53678929765886)",
     "dimensions": {
       "height": 630,
       "width": 945,
@@ -332,8 +332,8 @@
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Positive Intelligence&fontSizeTwo=8&color=%23efefef",
     "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
-      "height": 627,
       "width": 1200,
+      "height": 630,
       "type": "png"
     },
     "addedOn": "2024-01-14T11:35:45.000Z"
@@ -343,7 +343,7 @@
     "link": "https://new.computer/",
     "category": "company",
     "imageURL": "https://dot-landing-1ypq1naat-foobarbaz-inc.vercel.app/opengraph-image.png?c5b47b123f27770f",
-    "backgroundColor": "rgb(254.9938080495356,254.99071207430342,254.99174406604746)",
+    "backgroundColor": "rgb(254.99176107106075,254.98558187435634,254.98661174047373)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -369,7 +369,7 @@
     "link": "https://craigmod.com/",
     "category": "personal",
     "imageURL": "https://craigmod.com/images/craigmod-homepage-image.jpg",
-    "backgroundColor": "rgb(109.31761006289308,99.65408805031447,83.50628930817611)",
+    "backgroundColor": "rgb(102.37689969604864,92.44376899696049,73.72948328267478)",
     "dimensions": {
       "height": 1067,
       "width": 1600,
@@ -384,8 +384,8 @@
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=PJ Onori's blog&fontSizeTwo=8&color=%23efefef",
     "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
+      "height": 627,
       "width": 1200,
-      "height": 630,
       "type": "png"
     },
     "addedOn": "2024-01-14T11:35:45.000Z"
@@ -434,7 +434,7 @@
     "link": "https://kimchiii.space",
     "category": "personal",
     "imageURL": "https://kunall.is/og.png",
-    "backgroundColor": "rgb(254.97771587743733,251.9874651810585,239.99303621169918)",
+    "backgroundColor": "rgb(255,252,240)",
     "dimensions": {
       "height": 1260,
       "width": 2400,
@@ -446,12 +446,12 @@
     "title": "Chris Collins",
     "link": "https://www.scottishstoater.com",
     "category": "personal",
-    "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Chris Collins&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18,18,18)",
+    "imageURL": "https://www.scottishstoater.com/static/opengraph-default.jpg",
+    "backgroundColor": "rgb(254.73656480505795,254.73656480505795,254.67966280295047)",
     "dimensions": {
+      "height": 660,
       "width": 1200,
-      "height": 630,
-      "type": "png"
+      "type": "jpg"
     },
     "addedOn": "2024-01-14T11:35:45.000Z"
   },
@@ -460,7 +460,7 @@
     "link": "https://575.life",
     "category": "personal",
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=575 life in haiku&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18.01409869083585,18.01409869083585,18.01409869083585)",
+    "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
       "height": 627,
       "width": 1200,
@@ -486,7 +486,7 @@
     "link": "https://stephango.com",
     "category": "blog",
     "imageURL": "https://stephango.com/assets/card.png",
-    "backgroundColor": "rgb(18,18,18)",
+    "backgroundColor": "rgb(40.20432692307692,46.98798076923077,32.04807692307692)",
     "dimensions": {
       "height": 600,
       "width": 1200,
@@ -499,7 +499,7 @@
     "link": "https://100r.co",
     "category": "company",
     "imageURL": "https://100r.co/media/services/icon.jpg",
-    "backgroundColor": "rgb(0.012702078521939953,0.012702078521939953,0.012702078521939953)",
+    "backgroundColor": "rgb(0.0170261066969353,0.0170261066969353,0.0170261066969353)",
     "dimensions": {
       "height": 2000,
       "orientation": 1,
@@ -578,7 +578,7 @@
     "link": "https://backend.cafe/",
     "category": "blog",
     "imageURL": "https://cdn.hashnode.com/res/hashnode/image/upload/v1634415927066/IaO_pzvse.png",
-    "backgroundColor": "rgb(0.10668563300142248,0.09957325746799431,0.09103840682788052)",
+    "backgroundColor": "rgb(0.07099697885196375,0.06797583081570997,0.0649546827794562)",
     "dimensions": {
       "height": 420,
       "width": 800,
@@ -604,7 +604,7 @@
     "link": "https://commaok.xyz",
     "category": "personal",
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Josh Bleecher Snyder&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18,18,18)",
+    "backgroundColor": "rgb(18.007070707070707,18.007070707070707,18.007070707070707)",
     "dimensions": {
       "height": 627,
       "width": 1200,
@@ -656,7 +656,7 @@
     "link": "https://imskanand.vercel.app/",
     "category": "personal",
     "imageURL": "https://i.postimg.cc/gjcBCb9D/og-image.png",
-    "backgroundColor": "rgb(11.481268011527378,17.89048991354467,35.23919308357349)",
+    "backgroundColor": "rgb(45.25501432664756,58.19770773638969,77.29512893982807)",
     "dimensions": {
       "height": 667,
       "width": 1280,
@@ -669,7 +669,7 @@
     "link": "https://udara.io",
     "category": "personal",
     "imageURL": "https://udaraio-shader-og.vercel.app/api/uio?title=Udara+Jay&tag=Index",
-    "backgroundColor": "rgb(228,228,234)",
+    "backgroundColor": "rgb(227.99487704918033,227.99487704918033,233.99487704918033)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -695,7 +695,7 @@
     "link": "https://maggieappleton.com",
     "category": "personal",
     "imageURL": "https://maggieappleton.com/og.png?title=Maggie+Appleton&description=Maggie+Appleton%27s+digital+garden+of+visual+essays%2C+notes%2C+and+patterns+about+programming%2C+design%2C+anthropology%2C+and+software.",
-    "backgroundColor": "rgb(245.71428571428572,244.72321428571428,240.66071428571428)",
+    "backgroundColor": "rgb(245.85093896713616,244.8931924882629,240.86032863849766)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -734,7 +734,7 @@
     "link": "https://liveblocks.io",
     "category": "company",
     "imageURL": "https://liveblocks.io/images/social-images/social-image.png",
-    "backgroundColor": "rgb(8.443181818181818,8.443181818181818,8.443181818181818)",
+    "backgroundColor": "rgb(8.450563204005006,8.450563204005006,8.450563204005006)",
     "dimensions": {
       "height": 1260,
       "width": 2400,
@@ -760,7 +760,7 @@
     "link": "https://dhrv.pw/",
     "category": "personal",
     "imageURL": "https://dhrv.pw/share/home.png?v=d04c7be8b939",
-    "backgroundColor": "rgb(249.98541666666668,248.98541666666668,245.98541666666668)",
+    "backgroundColor": "rgb(250,249,246)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -801,8 +801,8 @@
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Ben Smith&fontSizeTwo=8&color=%23efefef",
     "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
+      "height": 627,
       "width": 1200,
-      "height": 630,
       "type": "png"
     },
     "addedOn": "2024-01-18T04:25:34.000Z"
@@ -866,8 +866,8 @@
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=The Architecture of Silence&fontSizeTwo=8&color=%23efefef",
     "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
+      "height": 627,
       "width": 1200,
-      "height": 630,
       "type": "png"
     },
     "addedOn": "2024-02-06T11:45:48.000Z"
@@ -879,8 +879,8 @@
     "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=47nil&fontSizeTwo=8&color=%23efefef",
     "backgroundColor": "rgb(18,18,18)",
     "dimensions": {
+      "height": 627,
       "width": 1200,
-      "height": 630,
       "type": "png"
     },
     "addedOn": "2024-02-06T12:12:44.000Z"
@@ -942,7 +942,7 @@
     "link": "https://sahithyan.dev",
     "category": "personal",
     "imageURL": "https://sahithyan.dev/og/index.jpeg",
-    "backgroundColor": "rgb(168.309375,198.909375,231.1)",
+    "backgroundColor": "rgb(105.95604395604396,173.0521978021978,225.2032967032967)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -955,7 +955,7 @@
     "link": "https://psykip.vercel.app",
     "category": "project",
     "imageURL": "https://psykip.vercel.app/og.jpg",
-    "backgroundColor": "rgb(219.11345646437994,218.28496042216358,221.22955145118735)",
+    "backgroundColor": "rgb(219.52604166666666,218.55729166666666,221.58463541666666)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -981,7 +981,7 @@
     "link": "https://uncenter.dev",
     "category": "personal",
     "imageURL": "https://uncenter.dev/1024w.png?v=2316a73de1f9",
-    "backgroundColor": "rgb(151.43502824858757,158.1638418079096,178.8135593220339)",
+    "backgroundColor": "rgb(150.9623188405797,159.00289855072464,180.98260869565217)",
     "dimensions": {
       "height": 1024,
       "width": 1024,
@@ -1020,7 +1020,7 @@
     "link": "https://www.emmettshine.com",
     "category": "personal",
     "imageURL": "https://www.emmettshine.com/og.png",
-    "backgroundColor": "rgb(248.15843270868825,248.15843270868825,246.18057921635435)",
+    "backgroundColor": "rgb(247.84349258649095,247.84349258649095,245.86161449752882)",
     "dimensions": {
       "height": 482,
       "width": 1128,
@@ -1058,12 +1058,13 @@
     "title": "Maxime",
     "link": "https://www.maximelegrelle.com",
     "category": "personal",
-    "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Maxime&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18,18,18)",
+    "imageURL": "https://maximelegrelle.com/public/images-opt/undisclosed-handle.jpg",
+    "backgroundColor": "rgb(254.95729013254785,254.88659793814432,254.79823269513992)",
     "dimensions": {
+      "height": 959,
+      "orientation": 1,
       "width": 1200,
-      "height": 630,
-      "type": "png"
+      "type": "jpg"
     },
     "addedOn": "2024-02-21T07:31:50.000Z"
   },
@@ -1085,7 +1086,7 @@
     "link": "https://alexwidua.com/",
     "category": "personal",
     "imageURL": "https://alexwidua.com/og.png",
-    "backgroundColor": "rgb(246.0208105147864,245.973713033954,245.8619934282585)",
+    "backgroundColor": "rgb(245.95504385964912,245.9813596491228,246.00986842105263)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -1098,7 +1099,7 @@
     "link": "https://andychung.me",
     "category": "personal",
     "imageURL": "https://andychung.me/og-image.jpg",
-    "backgroundColor": "rgb(253.95093062605753,242.87478849407785,228.8663282571912)",
+    "backgroundColor": "rgb(253.79609929078015,242.63652482269504,228.85638297872342)",
     "dimensions": {
       "height": 1260,
       "width": 2400,
@@ -1111,7 +1112,7 @@
     "link": "https://productdevbook.com/",
     "category": "project",
     "imageURL": "https://productdevbook.com/og/index.png?v=ad089db801",
-    "backgroundColor": "rgb(14.216470588235294,83.88705882352942,103.81764705882352)",
+    "backgroundColor": "rgb(15.142212189616252,84.7765237020316,103.93679458239278)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -1137,7 +1138,7 @@
     "link": "https://nucleoapp.com/",
     "category": "project",
     "imageURL": "https://nucleoapp.com/assets/img/open-graph-home.png",
-    "backgroundColor": "rgb(237.92832369942195,238.86936416184972,238.8994219653179)",
+    "backgroundColor": "rgb(238.10208816705335,239.0278422273782,239.05336426914153)",
     "dimensions": {
       "height": 630,
       "width": 1200,
@@ -1163,13 +1164,12 @@
     "link": "https://pepicrft.me/",
     "category": "personal",
     "dimensions": {
-      "height": 400,
-      "orientation": 1,
-      "width": 400,
-      "type": "jpg"
+      "width": 1200,
+      "height": 630,
+      "type": "png"
     },
-    "imageURL": "https://substackcdn.com/image/fetch/$s_!LyzR!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf3ea601-3f55-43bf-a08f-066668e23640_3024x4032.jpeg",
-    "backgroundColor": "rgb(29.428790199081163,84.15160796324655,216.9739663093415)",
+    "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=PEDRO PIÑERA&fontSizeTwo=8&color=%23efefef",
+    "backgroundColor": "rgb(18,18,18)",
     "addedOn": "2024-03-06T13:35:22.000Z"
   },
   {
@@ -1216,12 +1216,12 @@
     "link": "https://www.micahcantor.com/",
     "category": "personal",
     "dimensions": {
-      "width": 1200,
       "height": 630,
+      "width": 1280,
       "type": "png"
     },
-    "imageURL": "https://og.barelyhuman.xyz/generate?fontSize=14&backgroundColor=%23121212&title=Micah Cantor&fontSizeTwo=8&color=%23efefef",
-    "backgroundColor": "rgb(18,18,18)",
+    "imageURL": "https://micahcantor.com/server/thumbnail.88623e1f.png",
+    "backgroundColor": "rgb(15.181532004197273,23.054564533053515,42.86358866736621)",
     "addedOn": "2024-04-01T04:25:08.000Z"
   },
   {
@@ -1234,7 +1234,7 @@
       "type": "jpg"
     },
     "imageURL": "https://storage.ghost.io/c/85/16/85160c26-452d-4b36-87f4-e004becb4f04/content/images/2022/02/dave-penfold.jpg",
-    "backgroundColor": "rgb(215.32445520581115,205.98062953995156,203.7360774818402)",
+    "backgroundColor": "rgb(216.70180722891567,206.40963855421685,204.71385542168676)",
     "addedOn": "2024-04-02T07:12:19.000Z"
   },
   {
@@ -1260,7 +1260,7 @@
       "type": "jpg"
     },
     "imageURL": "https://ibelick.com/og.jpg",
-    "backgroundColor": "rgb(5.505263157894737,5.505263157894737,5.505263157894737)",
+    "backgroundColor": "rgb(4.948275862068965,4.948275862068965,4.948275862068965)",
     "addedOn": "2024-04-05T03:53:32.000Z"
   },
   {
@@ -1273,7 +1273,7 @@
       "type": "jpg"
     },
     "imageURL": "https://www.toolsforhumanity.com/images/meta_general.jpg",
-    "backgroundColor": "rgb(233.48458149779736,233.56828193832598,239.83553597650513)",
+    "backgroundColor": "rgb(234.85826771653544,234.63937007874017,240.93700787401573)",
     "addedOn": "2024-04-05T07:02:39.000Z"
   },
   {
@@ -1286,7 +1286,7 @@
       "type": "jpg"
     },
     "imageURL": "https://sonnet.io/images/me.jpg",
-    "backgroundColor": "rgb(23.84010840108401,29.32791327913279,28.100271002710027)",
+    "backgroundColor": "rgb(25.8925,31.84,30.1)",
     "addedOn": "2024-04-18T11:09:57.000Z"
   },
   {
@@ -1325,7 +1325,7 @@
       "type": "png"
     },
     "imageURL": "https://ansubkhan.com/og/home.png",
-    "backgroundColor": "rgb(254.97252747252747,254.97252747252747,254.9793956043956)",
+    "backgroundColor": "rgb(254.98586118251927,254.98714652956298,254.99485861182518)",
     "addedOn": "2024-04-23T16:45:39.000Z"
   },
   {
@@ -1403,7 +1403,7 @@
       "type": "png"
     },
     "imageURL": "https://wojtek.im/opengraph-image.png?db28476998bc609b",
-    "backgroundColor": "rgb(0.09212121212121212,1.0436363636363637,0.656969696969697)",
+    "backgroundColor": "rgb(0.1003671970624235,1.1321909424724603,0.6964504283965728)",
     "addedOn": "2024-04-26T11:38:16.000Z"
   },
   {
@@ -1416,7 +1416,7 @@
       "type": "png"
     },
     "imageURL": "https://glenn.me/og/og.png",
-    "backgroundColor": "rgb(210.9517819706499,212.90880503144655,215.90880503144655)",
+    "backgroundColor": "rgb(210.95015576323988,212.90965732087227,215.9086188992731)",
     "addedOn": "2024-04-26T11:38:16.000Z"
   },
   {
@@ -1429,7 +1429,7 @@
       "type": "png"
     },
     "imageURL": "https://joebell.studio/og.png",
-    "backgroundColor": "rgb(254.25768667642754,254.01756954612006,253.7847730600293)",
+    "backgroundColor": "rgb(254.32412790697674,254.0625,253.8168604651163)",
     "addedOn": "2024-04-26T11:38:16.000Z"
   },
   {
@@ -1442,7 +1442,7 @@
       "type": "jpg"
     },
     "imageURL": "https://hugorcd.com/og/home.jpg",
-    "backgroundColor": "rgb(244.4927536231884,238.51207729468598,226.80676328502415)",
+    "backgroundColor": "rgb(245.5178997613365,239.56085918854416,227.72076372315036)",
     "addedOn": "2024-05-02T15:54:00.000Z"
   },
   {
@@ -1482,7 +1482,7 @@
     },
     "imageURL": "https://baked.design/og.png?v=4",
     "addedOn": "2024-09-26T09:27:36.889Z",
-    "backgroundColor": "rgb(253.8076398362892,253.67394270122784,253.3956343792633)"
+    "backgroundColor": "rgb(252.75918367346938,252.92789115646258,253.0612244897959)"
   },
   {
     "title": "Ephraim Duncan",
@@ -1547,7 +1547,7 @@
     },
     "imageURL": "https://www.volkanakielle.com/volkan-akyel-og.png",
     "addedOn": "2025-03-18T19:14:22.094Z",
-    "backgroundColor": "rgb(242.91041666666666,242.91145833333334,239.91666666666666)"
+    "backgroundColor": "rgb(242.97791798107255,242.97791798107255,239.9789695057834)"
   },
   {
     "title": "Shu Ding",
@@ -1560,7 +1560,7 @@
     },
     "imageURL": "https://shud.in/opengraph-image?76757c67a2dd445d",
     "addedOn": "2025-03-24T05:56:43.261Z",
-    "backgroundColor": "rgb(251.9948347107438,251.9948347107438,251.99586776859505)"
+    "backgroundColor": "rgb(251.98464687819856,251.985670419652,251.98771750255887)"
   },
   {
     "title": "Mikkel Malmberg",
@@ -1573,6 +1573,6 @@
     },
     "imageURL": "https://mikkelmalmberg.com/og/home.png",
     "addedOn": "2025-05-12T17:13:46.364Z",
-    "backgroundColor": "rgb(246.99585062240664,242.99585062240664,234.99585062240664)"
+    "backgroundColor": "rgb(246.99588477366254,242.99588477366254,234.99588477366254)"
   }
 ]
